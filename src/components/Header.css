@@ -1,0 +1,19 @@
+.header {
+  background-color: rgba(0, 123, 255, 0.85);
+  color: #fff;
+  padding: 15px 30px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.header a {
+  color: #fff;
+  margin-right: 20px;
+  font-weight: bold;
+}
+
+.header a:hover {
+  text-decoration: underline;
+}

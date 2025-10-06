@@ -1,0 +1,25 @@
+.sidebar-left, .sidebar-right {
+  background-color: rgba(255,255,255,0.9);
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.sidebar-left h3, .sidebar-right h3 {
+  color: #1a1a2e;
+  margin-bottom: 10px;
+}
+
+.sidebar-left ul, .sidebar-right ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.sidebar-left li, .sidebar-right li {
+  margin-bottom: 6px;
+  cursor: pointer;
+}
+
+.sidebar-left li:hover, .sidebar-right li:hover {
+  color: #0d6efd;
+}

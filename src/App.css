@@ -1,0 +1,19 @@
+/* 全局背景与字体 */
+body {
+  margin: 0;
+  font-family: "Arial", sans-serif;
+  background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+  color: #333333;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* 主容器 */
+.home-container {
+  display: flex;
+  max-width: 1200px;
+  margin: 20px auto;
+  gap: 20px;
+}
